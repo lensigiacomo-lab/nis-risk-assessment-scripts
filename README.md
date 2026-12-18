@@ -62,7 +62,7 @@ python3 collectors/rapporto-txt.py controlli.json -o rapporto.txt
 - `strumenti.json`: risultati degli strumenti di audit (solo livello completo)
 - `rapporto.txt`: rapporto leggibile
 
-I JSON si importano in [NIS Sentinel](https://github.com/lensigiacomo-lab/nis-sentinel-demo), che li
+I JSON si importano in [NIS Sentinel](https://github.com/lensigiacomo-lab/nis-sentinel), che li
 valuta rispetto ai requisiti NIS2, ISO/IEC 27001, IEC 62443 e GDPR.
 
 ## Limiti
