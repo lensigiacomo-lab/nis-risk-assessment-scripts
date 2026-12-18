@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.pyc
+# risultati degli assessment: contengono dati sensibili, non pubblicarli mai
+controlli.json
+strumenti.json
+rapporto*.txt
+nis-sentinel-evidence-*.json
+Assessment-*/
+*.pub
+*.pem
+*.key

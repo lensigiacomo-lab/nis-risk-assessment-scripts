@@ -1,0 +1,63 @@
+Copyright (c) 2026 Giacomo Lensi. Tutti i diritti riservati.
+All rights reserved.
+
+LICENZA DI SOLA CONSULTAZIONE - NIS Risk Assessment Scripts
+(SPDX-License-Identifier: LicenseRef-Lensi-Proprietary)
+
+Questo NON è software open source. La pubblicazione del codice serve a renderlo
+consultabile e valutabile: non comporta rinuncia ad alcun diritto né concessione
+di licenze diverse da quelle scritte qui sotto.
+
+1. CHE COSA È CONSENTITO
+   a) Leggere il codice e la documentazione su GitHub.
+   b) Quanto previsto dai Termini di servizio di GitHub per i repository
+      pubblici (visualizzazione e fork all'interno di GitHub). Un fork non
+      attribuisce alcun diritto ulteriore e resta soggetto a questa licenza.
+   c) Ai docenti e alla commissione del corso di cybersecurity per cui il
+      progetto è presentato: scaricare, installare, eseguire e analizzare il
+      software, al solo fine della valutazione.
+   Restano salvi i diritti che la legge riconosce in modo inderogabile.
+
+2. CHE COSA È VIETATO SENZA CONSENSO SCRITTO DELL'AUTORE
+   a) Usare o eseguire il software, in tutto o in parte, anche internamente a
+      un'organizzazione, fuori dai casi del punto 1.
+   b) Copiarlo, modificarlo, tradurlo, integrarlo in altri prodotti o creare
+      opere derivate.
+   c) Distribuirlo, ripubblicarlo, venderlo, noleggiarlo, concederlo in licenza
+      o usarlo per fornire servizi a terzi, gratuiti o a pagamento.
+   d) Rimuovere o alterare il nome dell'autore e gli avvisi di copyright.
+   e) Presentarlo come opera propria o di altri, anche in corsi, esami, tesi,
+      concorsi, gare o portfolio.
+   f) Estrarne testo e dati, anche per addestrare sistemi di intelligenza
+      artificiale: l'autore si riserva espressamente tali utilizzi ai sensi
+      dell'art. 4 della direttiva (UE) 2019/790 e dell'art. 70-quater della
+      legge 22 aprile 1941, n. 633.
+
+3. RICHIESTE DI LICENZA
+   Per usi diversi, anche commerciali, contattare l'autore tramite il profilo
+   GitHub https://github.com/lensigiacomo-lab. Il silenzio non vale consenso.
+
+4. COMPONENTI DI TERZI
+   Librerie, font, testi normativi ufficiali e altri materiali di terzi restano
+   soggetti alle rispettive licenze e non sono rivendicati dall'autore.
+
+5. USO AUTORIZZATO E ASSENZA DI GARANZIE
+   Anche chi è autorizzato a usare il software può farlo solo su sistemi e reti
+   propri o con autorizzazione scritta del titolare. Il software è fornito "così
+   com'è", senza garanzie; nei limiti consentiti dalla legge l'autore non
+   risponde dei danni derivanti dal suo uso. Gli esiti non sono una
+   certificazione di conformità.
+
+6. LEGGE APPLICABILE
+   Si applica la legge italiana, in particolare la legge 22 aprile 1941, n. 633.
+   In caso di divergenza prevale il testo italiano.
+
+------------------------------------------------------------------------------
+ENGLISH SUMMARY
+This is NOT open source software. You may read the code on GitHub and exercise
+the rights GitHub's Terms of Service grant for public repositories (viewing and
+forking within GitHub). Course teachers and examiners may download and run it
+solely for grading. Any other use, copying, modification, redistribution, sale,
+removal of authorship notices, presentation as someone else's work, or text and
+data mining (including AI training) requires the author's prior written consent.
+Third-party components keep their own licenses. Provided "as is", no warranty.
